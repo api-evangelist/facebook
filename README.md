@@ -80,11 +80,7 @@ Everything profiled for Facebook is published on APIs.io rather than in this rep
 - [Facebook Audiences API](https://apis.io/apis/facebook/facebook-audiences-api/) — The Audiences API from Facebook — 1 operation(s) for audiences.
 - [Facebook Authentication API](https://apis.io/apis/facebook/facebook-authentication-api/) — The Authentication API from Facebook — 1 operation(s) for authentication.
 - [Facebook Campaigns API](https://apis.io/apis/facebook/facebook-campaigns-api/) — The Campaigns API from Facebook — 2 operation(s) for campaigns.
-- [Facebook Comments API](https://apis.io/apis/facebook/facebook-comments-api/) — The Comments API from Facebook — 2 operation(s) for comments.
 - [Facebook Conversations API](https://apis.io/apis/facebook/facebook-conversations-api/) — The Conversations API from Facebook — 2 operation(s) for conversations.
-- [Facebook Insights API](https://apis.io/apis/facebook/facebook-insights-api/) — The Insights API from Facebook — 3 operation(s) for insights.
-- [Facebook Media API](https://apis.io/apis/facebook/facebook-media-api/) — The Media API from Facebook — 4 operation(s) for media.
-- [Facebook Messages API](https://apis.io/apis/facebook/facebook-messages-api/) — The Messages API from Facebook — 2 operation(s) for messages.
 - [Facebook Pages API](https://apis.io/apis/facebook/facebook-pages-api/) — The Pages API from Facebook — 2 operation(s) for pages.
 - [Facebook Phone Numbers API](https://apis.io/apis/facebook/facebook-phone-numbers-api/) — The Phone Numbers API from Facebook — 2 operation(s) for phone numbers.
 - [Facebook Photos API](https://apis.io/apis/facebook/facebook-photos-api/) — The Photos API from Facebook — 2 operation(s) for photos.
@@ -94,7 +90,11 @@ Everything profiled for Facebook is published on APIs.io rather than in this rep
 - [Facebook Replies API](https://apis.io/apis/facebook/facebook-replies-api/) — The Replies API from Facebook — 1 operation(s) for replies.
 - [Facebook Tags API](https://apis.io/apis/facebook/facebook-tags-api/) — The Tags API from Facebook — 1 operation(s) for tags.
 - [Facebook Templates API](https://apis.io/apis/facebook/facebook-templates-api/) — The Templates API from Facebook — 1 operation(s) for templates.
-- [Facebook Users API](https://apis.io/apis/facebook/facebook-users-api/) — The Users API from Facebook — 4 operation(s) for users.
+- [Facebook Comments API](https://apis.io/apis/facebook/facebook-comments-api/) — The Comments API from Facebook, for comments.
+- [Facebook Insights API](https://apis.io/apis/facebook/facebook-insights-api/) — The Insights API from Facebook, for insights.
+- [Facebook Media API](https://apis.io/apis/facebook/facebook-media-api/) — The Media API from Facebook, for media.
+- [Facebook Messages API](https://apis.io/apis/facebook/facebook-messages-api/) — The Messages API from Facebook, for messages.
+- [Facebook Users API](https://apis.io/apis/facebook/facebook-users-api/) — The Users API from Facebook, for users.
 
 ### Published properties
 
@@ -106,36 +106,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Facebook Agentic Access](https://apis.io/agentic-access/facebook/facebook-agentic-access/)
 
-#### JSON Schema (62)
+#### JSON Schema (97)
 
 The data models the API reads and writes.
 
 - [Ad](https://apis.io/schemas/facebook/facebook-ad/)
+- [AdAccount](https://apis.io/schemas/facebook/facebook-ad-account/)
+- [AdList](https://apis.io/schemas/facebook/facebook-ad-list/)
+- [AdSetList](https://apis.io/schemas/facebook/facebook-ad-set-list/)
+- [AdSetRequest](https://apis.io/schemas/facebook/facebook-ad-set-request/)
 - [AdAccount](https://apis.io/schemas/facebook/facebook-adaccount/)
 - [AdList](https://apis.io/schemas/facebook/facebook-adlist/)
 - [AdSet](https://apis.io/schemas/facebook/facebook-adset/)
 - [AdSetList](https://apis.io/schemas/facebook/facebook-adsetlist/)
 - [AdSetRequest](https://apis.io/schemas/facebook/facebook-adsetrequest/)
 - [Campaign](https://apis.io/schemas/facebook/facebook-campaign/)
+- [CampaignList](https://apis.io/schemas/facebook/facebook-campaign-list/)
+- [CampaignRequest](https://apis.io/schemas/facebook/facebook-campaign-request/)
 - [CampaignList](https://apis.io/schemas/facebook/facebook-campaignlist/)
 - [CampaignRequest](https://apis.io/schemas/facebook/facebook-campaignrequest/)
 - [Comment](https://apis.io/schemas/facebook/facebook-comment/)
+- [CommentList](https://apis.io/schemas/facebook/facebook-comment-list/)
 - [CommentList](https://apis.io/schemas/facebook/facebook-commentlist/)
 - [Conversation](https://apis.io/schemas/facebook/facebook-conversation/)
+- [ConversationList](https://apis.io/schemas/facebook/facebook-conversation-list/)
 - [ConversationList](https://apis.io/schemas/facebook/facebook-conversationlist/)
+- [CustomAudienceList](https://apis.io/schemas/facebook/facebook-custom-audience-list/)
+- [CustomAudienceRequest](https://apis.io/schemas/facebook/facebook-custom-audience-request/)
 - [CustomAudience](https://apis.io/schemas/facebook/facebook-customaudience/)
 - [CustomAudienceList](https://apis.io/schemas/facebook/facebook-customaudiencelist/)
-- [CustomAudienceRequest](https://apis.io/schemas/facebook/facebook-customaudiencerequest/)
-- [Insight](https://apis.io/schemas/facebook/facebook-insight/)
-- [InsightList](https://apis.io/schemas/facebook/facebook-insightlist/)
-- [InstagramComment](https://apis.io/schemas/facebook/facebook-instagramcomment/)
-- [InstagramCommentList](https://apis.io/schemas/facebook/facebook-instagramcommentlist/)
-- [InstagramInsight](https://apis.io/schemas/facebook/facebook-instagraminsight/)
-- [InstagramInsightList](https://apis.io/schemas/facebook/facebook-instagraminsightlist/)
-- [InstagramMedia](https://apis.io/schemas/facebook/facebook-instagrammedia/)
-- [InstagramUser](https://apis.io/schemas/facebook/facebook-instagramuser/)
-- [MediaList](https://apis.io/schemas/facebook/facebook-medialist/)
-- …and 37 more published on APIs.io
+- …and 72 more published on APIs.io
 
 #### JSON Structure (6)
 
@@ -148,10 +148,11 @@ Data models expressed in JSON Structure.
 - [Marketing Api Campaign Structure](https://apis.io/json-structure/facebook/marketing-api-campaign-structure/)
 - [Threads Api Threads Media Structure](https://apis.io/json-structure/facebook/threads-api-threads-media-structure/)
 
-#### JSON-LD (3)
+#### JSON-LD (4)
 
 Linked-data contexts for the provider's vocabulary.
 
+- [Facebook Context](https://apis.io/jsonld/facebook/facebook-context/)
 - [Facebook Graph Api Context](https://apis.io/jsonld/facebook/facebook-graph-api-context/)
 - [Facebook Instagram Api Context](https://apis.io/jsonld/facebook/facebook-instagram-api-context/)
 - [Facebook Marketing Api Context](https://apis.io/jsonld/facebook/facebook-marketing-api-context/)
@@ -215,11 +216,38 @@ Postman and Open Collection request collections.
 - [Facebook Graph Ad Accounts Audiences API](https://apis.io/collections/facebook/postman-facebook-audiences-api/)
 - …and 17 more published on APIs.io
 
-#### Governance rules (2)
+#### Overlays (21)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Facebook Ad Accounts Api Phrasing Overlay](https://apis.io/overlays/facebook/facebook-ad-accounts-api-phrasing-overlay/)
+- [Facebook Ad Sets Api Phrasing Overlay](https://apis.io/overlays/facebook/facebook-ad-sets-api-phrasing-overlay/)
+- [Facebook Ads Api Phrasing Overlay](https://apis.io/overlays/facebook/facebook-ads-api-phrasing-overlay/)
+- [Facebook Audiences Api Phrasing Overlay](https://apis.io/overlays/facebook/facebook-audiences-api-phrasing-overlay/)
+- [Facebook Authentication Api Phrasing Overlay](https://apis.io/overlays/facebook/facebook-authentication-api-phrasing-overlay/)
+- [Facebook Campaigns Api Phrasing Overlay](https://apis.io/overlays/facebook/facebook-campaigns-api-phrasing-overlay/)
+- [Facebook Comments Api Phrasing Overlay](https://apis.io/overlays/facebook/facebook-comments-api-phrasing-overlay/)
+- [Facebook Conversations Api Phrasing Overlay](https://apis.io/overlays/facebook/facebook-conversations-api-phrasing-overlay/)
+- [Facebook Insights Api Phrasing Overlay](https://apis.io/overlays/facebook/facebook-insights-api-phrasing-overlay/)
+- [Facebook Media Api Phrasing Overlay](https://apis.io/overlays/facebook/facebook-media-api-phrasing-overlay/)
+- [Facebook Messages Api Phrasing Overlay](https://apis.io/overlays/facebook/facebook-messages-api-phrasing-overlay/)
+- [Facebook Pages Api Phrasing Overlay](https://apis.io/overlays/facebook/facebook-pages-api-phrasing-overlay/)
+- [Facebook Phone Numbers Api Phrasing Overlay](https://apis.io/overlays/facebook/facebook-phone-numbers-api-phrasing-overlay/)
+- [Facebook Photos Api Phrasing Overlay](https://apis.io/overlays/facebook/facebook-photos-api-phrasing-overlay/)
+- [Facebook Posts Api Phrasing Overlay](https://apis.io/overlays/facebook/facebook-posts-api-phrasing-overlay/)
+- [Facebook Profile Api Phrasing Overlay](https://apis.io/overlays/facebook/facebook-profile-api-phrasing-overlay/)
+- [Facebook Publishing Api Phrasing Overlay](https://apis.io/overlays/facebook/facebook-publishing-api-phrasing-overlay/)
+- [Facebook Replies Api Phrasing Overlay](https://apis.io/overlays/facebook/facebook-replies-api-phrasing-overlay/)
+- [Facebook Tags Api Phrasing Overlay](https://apis.io/overlays/facebook/facebook-tags-api-phrasing-overlay/)
+- [Facebook Templates Api Phrasing Overlay](https://apis.io/overlays/facebook/facebook-templates-api-phrasing-overlay/)
+- [Facebook Users Api Phrasing Overlay](https://apis.io/overlays/facebook/facebook-users-api-phrasing-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Facebook — jsonschema rules](https://apis.io/rules/facebook/facebook-jsonschema-spectral-rules/)
+- [Facebook API Rules](https://apis.io/rules/facebook/facebook-rules/)
 - [Facebook API Rules](https://apis.io/rules/facebook/facebook-spectral-rules/)
 
 #### Security (3)
@@ -257,25 +285,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://developers.facebook.com/support)
 - [Changelog](https://developers.facebook.com/docs/graph-api/changelog)
 - [Blog](https://developers.facebook.com/blog)
+- [Security](https://about.meta.com/security/vulnerability-disclosure-policy)
 - [Terms of service](https://developers.facebook.com/terms)
 - [Privacy policy](https://developers.facebook.com/policy)
 - [GitHub](https://github.com/facebook)
-- [Status](https://developers.facebook.com/status)
 
 ## API Evangelist rating
 
-**Kin Score 41.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 43.9** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 85.7 |
-| Contract quality | 21.9 |
+| Discoverability | 78.6 |
+| Contract quality | 25.3 |
 | Contract governance | 27.3 |
-| Operational transparency | 36.8 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 58.3 |
-| Access clarity | 28.9 |
+| Access clarity | 42.6 |
 
-**Agent readiness 28.2** — agent-aware
+**Agent readiness 31.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -283,7 +311,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | documented (partial credit) |
 | OpenAPI Examples | verified |
@@ -300,6 +328,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
