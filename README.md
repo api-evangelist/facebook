@@ -281,6 +281,7 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://facebook.com)
+- [Documentation](https://developer.meta.com/)
 - [Getting started](https://developers.facebook.com/docs/development/create-an-app)
 - [Support](https://developers.facebook.com/support)
 - [Changelog](https://developers.facebook.com/docs/graph-api/changelog)
